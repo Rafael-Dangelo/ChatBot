@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Chat IA</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+<button class="new-chat" onclick="newChat()">
++ Nova conversa
+</button>
+
+<div id="conversations"></div>
+
+</div>
+
+<!-- CHAT -->
+<div class="chat-area">
+
+<div id="messages" class="messages"></div>
+
+<!-- INPUT -->
+<form class="input-area" onsubmit="send(); return false;">
+
+<input 
+id="input" 
+placeholder="Enviar mensagem..."
+autocomplete="off"
+/>
+
+<button type="submit">➤</button>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
